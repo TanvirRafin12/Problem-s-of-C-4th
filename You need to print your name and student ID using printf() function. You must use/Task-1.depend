@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1761046341 source:c:\users\tanvir rafin\documents\cse 1102\task-2\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1761046643 source:c:\users\tanvir rafin\documents\cse 1102\task-1\main.c
+	<stdio.h>
+	<stdlib.h>
+
